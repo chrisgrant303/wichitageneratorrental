@@ -883,3 +883,25 @@ footer.site .footer-sep {
     margin-bottom: 2px;
   }
 }
+
+/* BUI-139 polish: guide freshness line, reply-time line, job-context note */
+.page-meta {
+  margin: 0 0 4px;
+  font-size: 0.86rem;
+  color: var(--ink-soft);
+}
+.page-head .page-meta + .page-head-actions { margin-top: 14px; }
+.reply-sla {
+  margin: 0 0 10px;
+  font-size: 0.92rem;
+  color: var(--ink-soft);
+}
+form.lead-form .reply-sla { grid-column: 1 / -1; margin: 4px 0 0; font-size: 0.86rem; }
+.job-context {
+  margin: 0;
+  padding: 8px 12px;
+  border-left: 4px solid var(--yellow, #f2b705);
+  background: rgba(0, 0, 0, 0.04);
+  font-size: 0.9rem;
+}
+.job-context[hidden] { display: none; }
